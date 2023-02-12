@@ -1,9 +1,17 @@
 There are three (well known, standard) zip formats that support encryption:
 * Old ZipCrypto - not secure, not recommended
-* AE-1 - AES256 (or smaller key size) includes CRC of the plain text
-* AE-2 - AES256 (or smaller key size) identical to AE-1 but with no CRC of the plain text (set to 0)
+* AE-1 - AES-256 (or smaller key size) includes CRC of the plain text
+* AE-2 - AES-256 (or smaller key size) identical to AE-1 but with no CRC of the plain text (set to 0)
 
 There are other variants, for example some extensions are common where the meta data is encrypted.
+
+Puren Tonbo's support for zip files comes from:
+
+  * pyzipper - https://github.com/danifus/pyzipper Python 3 only, will be installed via pip automatically when Puren Tonbo is installed
+  * mzipaes.py - originally created by maxpat78 as part of https://github.com/maxpat78/CryptoPad/ who kindly relicensed for use with Puren Tonbo under a LGPL license https://github.com/maxpat78/CryptoPad/issues/2
+
+AE-1 and AE-2 use AES-256 with CTR mode, with PBKDF2 used for key derivation.
+HMAC-SHA1 is used (AE-2 only?).
 
 ## Resources
 
