@@ -21,3 +21,6 @@ HMAC-SHA1 is used (AE-2 only?).
   * https://www.winzip.com/win/es/aes_info.html
   * https://www.winzip.com/en/
   * WinRAR - implements creation of AE-1 format zip files
+  * 7z / 7-Zip - implements creation of AE-2 format zip files
+  * https://pkware.cachefly.net/webdocs/APPNOTE/APPNOTE-5.2.0.txt
+
