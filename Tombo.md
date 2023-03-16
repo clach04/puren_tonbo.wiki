@@ -10,8 +10,9 @@ http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 ## Limitations
 
   * In Tombo file encoding utf-8 does NOT work for anything outside of Basic Multilingual Plane (BMP), i.e. emoji
-  * limitations, original version will not launch external applications for encrypted chi files (note, feature present in https://github.com/clach04/tombo)
+  * limitations, original version will not launch external applications for encrypted chi files (note, feature present in https://github.com/clach04/tombo/releases/tag/2.0b5_external_apps_chi)
   * max file size is small (64Kb)
+  * only one instance of Tombo can be ran at the same time, i.e. limited to single directory of notes (can not run two instances of Tombo with a different note directory)
 
 ## Software Links
 
