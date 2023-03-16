@@ -1,7 +1,7 @@
 Tombo is the original Windows (Windows CE, Pocket PC, Windows Mobile) note program.
 
 
-  * http://tombo.osdn.jp/En/
+  * http://tombo.osdn.jp/En/ (http://tombo.sourceforge.jp/En/ redirects)
       * https://osdn.net/projects/tombo/scm/
       * https://osdn.net/cvs/view/tombo/
       * Forks and mirrors
