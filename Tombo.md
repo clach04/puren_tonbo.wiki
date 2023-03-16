@@ -1,5 +1,19 @@
-Tombo is the original Windows (Windows CE, Pocket PC, Windows Mobile) note program.
+Tombo is the original Microsoft Windows (Windows CE, Pocket PC, Windows Mobile) note program.
 
+http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
+
+## Problems
+
+  * As of 2023 with Windows 10, keyboard navigation doesn't work the way it used to
+      * Tree navigation using keys, e.g. start to type name of directory/folder does NOT work (used to work with Windows 98, 2000, XP)
+
+## Limitations
+
+  * In Tombo file encoding utf-8 does NOT work for anything outside of Basic Multilingual Plane (BMP), i.e. emoji
+  * limitations, original version will not launch external applications for encrypted chi files (note, feature present in https://github.com/clach04/tombo)
+  * max file size is small (64Kb)
+
+## Software Links
 
   * http://tombo.osdn.jp/En/ (http://tombo.sourceforge.jp/En/ redirects)
       * https://osdn.net/projects/tombo/scm/
