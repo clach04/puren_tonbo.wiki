@@ -6,6 +6,7 @@ http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
   * As of 2023 with Windows 10, keyboard navigation doesn't work the way it used to
       * Tree navigation using keys, e.g. start to type name of directory/folder does NOT work (used to work with Windows 98, 2000, XP)
+      * Editing/Viewing text, win10; selection for copy/paste; ctrl-shift cursor key in Tombo does NOT work
 
 ## Limitations
 
