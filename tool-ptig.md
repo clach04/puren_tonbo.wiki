@@ -9,3 +9,7 @@ https://github.com/clach04/puren_tonbo#ptig
 rg - ripgrep like:
 
 ![image](https://user-images.githubusercontent.com/424032/227789093-3ba8e704-5162-4b1a-887e-9a3f42390530.png)
+
+grep like with utf-8 Japanese characters (this text is taken from http://tombo.osdn.jp/):
+
+![image](https://user-images.githubusercontent.com/424032/227792398-34f4e6f2-ca4c-4d0f-b2c3-4989920b4ef6.png)
