@@ -36,3 +36,5 @@ http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
        * https://osdn.net/projects/tombo/releases/p1532 simple command line utility - 32-bit binaries for Microsoft Windows and Linux
        * https://osdn.net/projects/tombo/scm/git/Tombo/tree/master/contrib/TomboCrypt/ - source code in git can be built with `gcc -static -DTOMBO -oTomboCrypt *.cpp *.c  -lstdc++`
        * https://osdn.net/cvs/view/tombo/Tombo/contrib/TomboCrypt/ - source code in CVS
+  * https://github.com/clach04/chi_io/ - Pure Python read/write encryption/decryption of encrypted Tombo chi files
+  * https://hg.sr.ht/~clach04/pytombo
