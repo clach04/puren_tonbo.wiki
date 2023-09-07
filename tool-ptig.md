@@ -1,5 +1,7 @@
 ptig is an interactive grep/search tool that also allows viewing and editing of both plain text and encrypted text files.
 
+ptig wraps [ptgrep ](https://github.com/clach04/puren_tonbo#ptgrep) which itself is a grep-like tool similar to; grep, ripgrep/rg, the silver searcher/ag, sift, pss, ack.
+
 https://github.com/clach04/puren_tonbo#ptig
 
 ## Screenshots
