@@ -1,4 +1,4 @@
-ptig is an interactive grep/search tool that also allows viewing and editing of both plain text and encrypted text files.
+ptig is an interactive command line grep/search tool that also allows viewing and editing of both plain text and encrypted text files.
 
 ptig wraps [ptgrep ](https://github.com/clach04/puren_tonbo#ptgrep) which itself is a [grep-like tool](https://github.com/clach04/puren_tonbo/wiki/grep%E2%80%90like-tools) similar to; grep, ripgrep/rg, the silver searcher/ag, sift, pss, ack.
 
