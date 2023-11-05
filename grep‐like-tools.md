@@ -7,6 +7,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * ack
   * pss
   * ugrep
+  * https://github.com/monochromegane/the_platinum_searcher
 
 Help output from similar tools.
 
