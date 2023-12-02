@@ -12,7 +12,9 @@ http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
   * In Tombo file encoding utf-8 does NOT work for anything outside of Basic Multilingual Plane (BMP), i.e. emoji
   * limitations, original version will not launch external applications for encrypted chi files (note, feature present in https://github.com/clach04/tombo/releases/tag/2.0b5_external_apps_chi)
-  * max file size is small (64Kb)
+  * max file size is small, potentially leading to silent corruption. NOTE differences/complications (64Kb)
+      * Tombo 1.17 can load files greater than ~30Kb in size, but will silently truncated when saving or copy/pasting into a new note.
+      * Tombo 2.0 beta 5 appears to be able to save text files above 100Kb
   * only one instance of Tombo can be ran at the same time, i.e. limited to single directory of notes (can not run two instances of Tombo with a different note directory) - [ptig](https://github.com/clach04/puren_tonbo/wiki/tool-ptig) does not have this limitation, it can both support multiple note/directory paths and also multiple instances can be ran at the same time.
 
 ## Software Links
