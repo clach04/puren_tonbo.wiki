@@ -10,8 +10,8 @@ Puren Tonbo's support for zip files comes from:
   * pyzipper - https://github.com/danifus/pyzipper Python 3 only, will be installed via pip automatically when Puren Tonbo is installed
   * mzipaes.py - originally created by maxpat78 as part of https://github.com/maxpat78/CryptoPad/ who kindly relicensed for use with Puren Tonbo under a LGPL license https://github.com/maxpat78/CryptoPad/issues/2
 
-AE-1 and AE-2 use AES-256 with CTR mode, with PBKDF2 used for key derivation.
-HMAC-SHA1 is used (AE-2 only?).
+AE-1 and AE-2 use AES-256 with CTR mode, with PBKDF2 used for key derivation (note in 2023 iteration count considered VERY low).
+HMAC-SHA1 is used (AE-2 only?) for authentication.
 
 ## Resources
 
