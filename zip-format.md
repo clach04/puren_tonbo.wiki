@@ -1,5 +1,5 @@
 There are three (well known, standard) zip formats that support encryption:
-* Old ZipCrypto - not secure, not recommended
+* Old ZipCrypto - not secure, not recommended - https://blog.devolutions.net/2020/08/why-you-should-never-use-zipcrypto/
 * AE-1 - AES-256 (or smaller key size) includes CRC of the plain text
 * AE-2 - AES-256 (or smaller key size) identical to AE-1 but with no CRC of the plain text (set to 0)
 
