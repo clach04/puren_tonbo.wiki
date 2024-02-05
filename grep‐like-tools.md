@@ -5,7 +5,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * the silver searcher - ag
   * sift
   * ack
-  * pss
+  * pss - https://github.com/eliben/pss
   * ugrep
   * https://github.com/monochromegane/the_platinum_searcher
 
