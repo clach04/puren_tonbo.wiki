@@ -65,6 +65,8 @@ Under recent Android versions requires multiple clicks to bring up search and ed
 
 ### chi_io
 
+https://pypi.org/project/chi-io/
+
   * https://github.com/clach04/chi_io/ - Pure Python read/write encryption/decryption of encrypted Tombo chi files
 
 ### PyTombo
