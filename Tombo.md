@@ -29,7 +29,7 @@ Incremental search with control over encrypted search or not.
       * https://osdn.net/projects/tombo/scm/
       * https://osdn.net/cvs/view/tombo/
       * Forks and mirrors
-          * https://github.com/clach04/tombo_cvs - old code, 2002-2006
+          * https://github.com/clach04/tombo_cvs - old code, 2002-2006. Contains branches for older versions
           * https://github.com/clach04/tombo - latest, with some minor new features ahead of upstream - missing CVS history, 2009+
 
 ### kumagusu
