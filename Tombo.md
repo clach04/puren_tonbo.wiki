@@ -23,6 +23,8 @@ http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
 For Windows (runs under Linux in WINE), WindowsCE, PocketPC, and WindowsMobile.
 
+Incremental search with control over encrypted search or not.
+
   * http://tombo.osdn.jp/En/ (http://tombo.sourceforge.jp/En/ redirects)
       * https://osdn.net/projects/tombo/scm/
       * https://osdn.net/cvs/view/tombo/
@@ -32,11 +34,17 @@ For Windows (runs under Linux in WINE), WindowsCE, PocketPC, and WindowsMobile.
 
 ### kumagusu
 
+Offers full search results rather than incremental. Always searches encryptes notes whether you want that or not.
+
   * https://osdn.net/projects/kumagusu/ - by tarshi
       * https://play.google.com/store/apps/details?id=jp.gr.java_conf.kumagusu
       * https://github.com/clach04/kumagusu_mirror
 
 ### mininoteviewer
+
+Implements incremental search, like original Tombo
+
+Under recent Android versions requires multiple clicks to bring up search and edit (due to lack of context menus post android 3?)
 
   * https://web.archive.org/web/20171221160557/http://hatapy.web.fc2.com/mininoteviewer.html (was http://hatapy.web.fc2.com/mininoteviewer.html) - by hatalab
       * https://play.google.com/store/apps/details?id=jp.gr.java_conf.hatalab.mnv
@@ -55,7 +63,7 @@ For Windows (runs under Linux in WINE), WindowsCE, PocketPC, and WindowsMobile.
        * https://osdn.net/projects/tombo/scm/git/Tombo/tree/master/contrib/TomboCrypt/ - source code in git can be built with `gcc -static -DTOMBO -oTomboCrypt *.cpp *.c  -lstdc++`
        * https://osdn.net/cvs/view/tombo/Tombo/contrib/TomboCrypt/ - source code in CVS
 
-### chio_io
+### chi_io
 
   * https://github.com/clach04/chi_io/ - Pure Python read/write encryption/decryption of encrypted Tombo chi files
 
