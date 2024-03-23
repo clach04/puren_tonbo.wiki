@@ -69,4 +69,6 @@ Under recent Android versions requires multiple clicks to bring up search and ed
 
 ### PyTombo
 
+Partial web and gtk UI. Offers excellent search via web interface including full text search (FTS) support. Also supports no -local files, notes can be in sftp, zip file, ftp server, etc.
+
   * https://hg.sr.ht/~clach04/pytombo
