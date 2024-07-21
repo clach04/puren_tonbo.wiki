@@ -1,4 +1,4 @@
-## puren tone crypto notes
+## puren tonbo crypto notes
 
 ## articles
 
