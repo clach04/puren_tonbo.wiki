@@ -3,6 +3,9 @@
   * https://github.com/clach04/puren_tonbo/wiki/vimcrypt-format
   * https://github.com/clach04/puren_tonbo/wiki/zip-format)
 
+  * https://github.com/clach04/puren_tonbo/issues/4
+
+
 ## articles
 
   * https://learn.microsoft.com/en-us/security/engineering/Cryptographic-Recommendations
