@@ -17,6 +17,7 @@
 
 ## Web based interfaces
 
+  * See nb above
   * https://github.com/srid/emanote
       * https://github.com/srid/neuron
   * https://github.com/gollum/gollum
