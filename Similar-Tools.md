@@ -6,6 +6,7 @@
 
   * nb
   * [zk](https://github.com/zk-org/zk)
+  * https://github.com/sirupsen/zk same name as above, different software 
 
 ## Web based interfaces
 
