@@ -13,6 +13,7 @@
 
   * See zk above for LSP
   * https://github.com/Feel-ix-343/markdown-oxide - The best-supported text editor is Neovim, but also popular with users are VSCode, Helix, and Zed. Markdown Oxide will work with any text editor implementing the Language Server Protocol, but support for features will depend on the extent to which the editor implements the LSP.
+  * https://github.com/epwalsh/obsidian.nvim
   * https://github.com/jakewvincent/mkdnflow.nvim - essentially markdown Vim wiki for neovim
 
 
