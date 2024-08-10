@@ -5,7 +5,7 @@
 
 ## Command line note interfaces
 
-  * nb
+  * [nb](https://github.com/xwmx/nb) bash implementation, also includes a Go version.
   * [zk](https://github.com/zk-org/zk) implementation im Go, included an LSP server for markdown links https://github.com/zk-org/zk/blob/main/docs/editors-integration.md
   * https://github.com/sirupsen/zk same name as above, different software. bash and ruby scripts with a python script for finding related notes.
 
