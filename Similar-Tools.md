@@ -6,12 +6,13 @@
 ## Command line note interfaces
 
   * [nb](https://github.com/xwmx/nb) bash implementation, also includes a Go version.
-  * [zk](https://github.com/zk-org/zk) implementation im Go, included an LSP server for markdown links https://github.com/zk-org/zk/blob/main/docs/editors-integration.md
+  * [zk](https://github.com/zk-org/zk) implementation in Go, included an LSP server for markdown links https://github.com/zk-org/zk/blob/main/docs/editors-integration.md
   * https://github.com/sirupsen/zk same name as above, different software. bash and ruby scripts with a python script for finding related notes.
 
 ## Text editor integration
 
-  * See zk above
+  * See zk above for LSP
+  * https://github.com/Feel-ix-343/markdown-oxide - The best-supported text editor is Neovim, but also popular with users are VSCode, Helix, and Zed. Markdown Oxide will work with any text editor implementing the Language Server Protocol, but support for features will depend on the extent to which the editor implements the LSP.
   * https://github.com/jakewvincent/mkdnflow.nvim - essentially markdown Vim wiki for neovim
 
 
