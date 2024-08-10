@@ -6,7 +6,7 @@
 
   * nb
   * [zk](https://github.com/zk-org/zk)
-  * https://github.com/sirupsen/zk same name as above, different software 
+  * https://github.com/sirupsen/zk same name as above, different software. bash and ruby scripts with a python script for finding related notes.
 
 ## Web based interfaces
 
