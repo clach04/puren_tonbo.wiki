@@ -1,10 +1,11 @@
-## regex search
+## grep-like, regex search
 
   * https://github.com/clach04/puren_tonbo/wiki/grep%E2%80%90like-tools
 
 
 ## Command line note interfaces
 
+  * https://github.com/simeg/eureka - rudt
   * [nb](https://github.com/xwmx/nb) bash implementation, also includes a Go version.
   * [zk](https://github.com/zk-org/zk) implementation in Go, included an LSP server for markdown links https://github.com/zk-org/zk/blob/main/docs/editors-integration.md
   * https://github.com/sirupsen/zk same name as above, different software. bash and ruby scripts with a python script for finding related notes.
