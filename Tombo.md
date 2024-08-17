@@ -40,6 +40,8 @@ Offers full search results rather than incremental. Always searches encryptes no
       * https://play.google.com/store/apps/details?id=jp.gr.java_conf.kumagusu
       * https://github.com/clach04/kumagusu_mirror
 
+Can not paste more than 128Kb https://github.com/aashishksahu/SafeSpace/issues/86
+
 ### mininoteviewer
 
 Implements incremental search, like original Tombo
