@@ -13,6 +13,7 @@ None of these formats are supported by NeoVIM/nvim - https://github.com/neovim/n
 
 ### Docs
 
+  * puren_tonbo support https://github.com/clach04/puren_tonbo?tab=readme-ov-file#vimcrypt
   * https://vim.fandom.com/wiki/Encryption
   * https://github.com/clach04/puren_tonbo/issues/4
   * https://github.com/clach04/puren_tonbo/issues/27
