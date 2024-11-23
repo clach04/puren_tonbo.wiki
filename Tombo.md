@@ -1,4 +1,8 @@
-Tombo is the original Microsoft Windows (Windows CE, Pocket PC, Windows Mobile) note program.
+Tombo is the original Microsoft Windows (Windows CE, Pocket PC, Windows Mobile) note program by Tomohisa Hirami.
+
+There are some Android tools compatible with Tombo (at least compatible with the .txt files and .chi files), for example, Kumagusu by Tarshi.
+
+I tried reaching out to both Tomohisa Hirami and Tarshi in early 2023 but have not had a response (I'd previously had some conversations with the original author in the earl 2000s).
 
 http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
