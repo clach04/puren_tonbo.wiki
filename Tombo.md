@@ -6,7 +6,7 @@ I tried reaching out to both Tomohisa Hirami and Tarshi in early 2023 but have n
 
 http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
-## CHI / BF001 - Format / Specification
+## CHI / BF01 - Format / Specification
 
 See https://github.com/clach04/chi_io#file-format-specification
 
