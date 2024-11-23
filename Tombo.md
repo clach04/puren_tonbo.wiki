@@ -4,7 +4,9 @@ There are some Android tools compatible with Tombo (at least compatible with the
 
 I tried reaching out to both Tomohisa Hirami and Tarshi in early 2023 but have not had a response (I'd previously had some conversations with the original author in the early 2000s).
 
-http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
+My fork https://github.com/clach04/tombo
+
+Original http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
 ## CHI / BF01 - Format / Specification
 
