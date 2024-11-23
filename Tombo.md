@@ -6,6 +6,10 @@ I tried reaching out to both Tomohisa Hirami and Tarshi in early 2023 but have n
 
 http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
+## CHI / BF001 - Format / Specification
+
+See https://github.com/clach04/chi_io#file-format-specification
+
 ## Problems
 
   * As of 2023 with Windows 10, [keyboard navigation doesn't work the way it used to](https://github.com/clach04/tombo/issues/4)
