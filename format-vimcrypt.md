@@ -5,7 +5,7 @@ There are a few different formats https://github.com/vim/vim/blob/master/runtime
  1. zip - weak method, backwards compatible - ❗ DO NOT USE ❗ Available in Vim 7.2 and earlier
  2. blowfish - method with flaws - ❗ DO NOT USE ❗ Available in Vim 7.3
  3. blowfish2 - medium method with flaws - ❗ DO NOT USE ❗ Available in Vim 7.4.399
- 4. xchacha20/xchacha20v2 available in Vim 8.2.3022+ - medium strong method using libsodium - https://github.com/vim/vim/blob/master/runtime/doc/options.txt#L2609 - No support in puren_tonbo
+ 4. xchacha20/xchacha20v2 available in Vim 8.2.3022+ - medium strong method using libsodium - https://github.com/vim/vim/blob/8daae6fea9080a0825b5d6b3bb38960d5064bf1b/runtime/doc/options.txt#L2673 - No support in puren_tonbo
 
 None of these formats are supported by NeoVIM/nvim - https://github.com/neovim/neovim/commit/85338fe1d5a56f82546e16c305c2048c081771e0
 
