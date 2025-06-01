@@ -11,3 +11,7 @@
 
   * https://learn.microsoft.com/en-us/security/engineering/Cryptographic-Recommendations
 
+## Notes
+
+  * https://crypto.stackexchange.com/questions/33737/is-it-better-to-encrypt-before-compression-or-vice-versa/33755#33755
+
