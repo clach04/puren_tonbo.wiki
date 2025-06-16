@@ -4,7 +4,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * ripgrep - rg
   * the silver searcher - ag
   * sift
-  * ack
+  * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
   * ugrep
   * https://github.com/monochromegane/the_platinum_searcher
@@ -540,6 +540,8 @@ Help output from similar tools.
       -h, --help                                 Show this help message
 
 ## ack
+
+https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
 
     Usage: ack [OPTION]... PATTERN [FILES OR DIRECTORIES]
 
