@@ -1,8 +1,8 @@
 Good old grep isn't the only (open source) text (regex) search tool.
 
   * grep
-  * ripgrep - rg
-  * the silver searcher - ag
+  * ripgrep - rg - https://github.com/BurntSushi/ripgrep
+  * the silver searcher - ag - https://github.com/ggreer/the_silver_searcher
   * sift
   * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
@@ -91,6 +91,8 @@ Help output from similar tools.
     General help using GNU software: <http://www.gnu.org/gethelp/>
 
 ## ripgrep - rg
+
+https://github.com/BurntSushi/ripgrep
 
     ripgrep 13.0.0
     Andrew Gallant <jamslam@gmail.com>
@@ -241,6 +243,7 @@ Help output from similar tools.
 
 ## the silver searcher - ag
 
+https://github.com/ggreer/the_silver_searcher
 
     Usage: ag [FILE-TYPE] [OPTIONS] PATTERN [PATH]
 
