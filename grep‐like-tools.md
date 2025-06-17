@@ -3,7 +3,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * grep
   * ripgrep - rg - https://github.com/BurntSushi/ripgrep
   * the silver searcher - ag - https://github.com/ggreer/the_silver_searcher
-  * sift
+  * sift - https://github.com/svent/sift
   * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
   * ugrep - https://github.com/Genivia/ugrep
@@ -377,6 +377,8 @@ https://github.com/ggreer/the_silver_searcher
     winget install "The Silver Searcher"
 
 ## sift
+
+https://github.com/svent/sift
 
     Usage:
       sift [OPTIONS] PATTERN [FILE|PATH|tcp://HOST:PORT]...
