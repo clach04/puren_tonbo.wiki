@@ -11,6 +11,7 @@
       * Uses openssl or gpg for encryption 😿 
   * [zk](https://github.com/zk-org/zk) implementation in Go, included an LSP server for markdown links https://github.com/zk-org/zk/blob/main/docs/editors-integration.md
   * https://github.com/sirupsen/zk same name as above, different software. bash and ruby scripts with a python script for finding related notes.
+  * https://github.com/xylous/settle/blob/master/doc/SETTLE_MANUAL.md - archived command line (with fuzzy search)
 
 ## Text editor integration
 
