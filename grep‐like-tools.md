@@ -7,7 +7,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
   * ugrep - https://github.com/Genivia/ugrep
-  * https://github.com/monochromegane/the_platinum_searcher
+  * the_platinum_searcher - pt - https://github.com/monochromegane/the_platinum_searcher
   * https://muharem.wordpress.com/2007/05/18/python-find-files-and-search-inside-them-find-grep/
 
 Help output from similar tools.
