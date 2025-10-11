@@ -3,7 +3,7 @@
   * https://github.com/clach04/puren_tonbo/wiki/vimcrypt-format
   * https://github.com/clach04/puren_tonbo/wiki/zip-format)
 
-  * https://github.com/clach04/puren_tonbo/issues/4
+  * plug-able encryption https://github.com/clach04/puren_tonbo/issues/4
   * document known weaknesses https://github.com/clach04/puren_tonbo/issues/27
 
 
