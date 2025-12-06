@@ -3,6 +3,8 @@
 
   * Gzip - see https://github.com/clach04/puren_tonbo/?tab=readme-ov-file#gzip
 
+https://github.com/clach04/puren_tonbo/issues/81
+
 ## Encryption and Compression
 
   * zip files
