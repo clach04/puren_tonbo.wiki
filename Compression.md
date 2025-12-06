@@ -7,7 +7,7 @@ https://github.com/clach04/puren_tonbo/issues/81
 
 ## Encryption and Compression
 
-  * zip files (note, can have encrypted with no conpression)
+  * zip files (note, can have encrypted with no compression - https://github.com/clach04/puren_tonbo/wiki/format-zip)
   * pgp format uses none or zip (can support zlib and bzip2). See https://www.gnupg.org/documentation/manuals/gnupg/GPG-Esoteric-Options.html and flag `--compress-algo`
 
 
