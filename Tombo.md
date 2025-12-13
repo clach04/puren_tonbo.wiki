@@ -31,7 +31,7 @@ See https://github.com/clach04/chi_io#file-format-specification
 
 ## Problems
 
-  * As of 2023 with Windows 10, [keyboard navigation doesn't work the way it used to](https://github.com/clach04/tombo/issues/4)
+  * Tombo for Windows - As of 2023 with Windows 10, [keyboard navigation doesn't work the way it used to](https://github.com/clach04/tombo/issues/4)
       * Tree navigation using keys, e.g. start to type name of directory/folder does NOT work with Windows 7 on wards (used to work with Windows 98, 2000, XP)
       * Editing/Viewing text, win10; selection for copy/paste; ctrl-shift cursor key in Tombo does NOT work
 
