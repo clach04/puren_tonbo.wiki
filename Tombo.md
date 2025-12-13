@@ -16,11 +16,12 @@ See https://github.com/clach04/puren_tonbo/wiki/Tombo#software-links for more de
 
   * https://github.com/clach04/kumagusu_mirror/
   * mininoteviewer - very dated Android version/UI. Implements incremental search, like original Tombo
+  * Tombo Edit
 
 ### Cross Platform
 
   * this project https://github.com/clach04/puren_tonbo/wiki/Tombo/_edit
-  * old Python 2 project WxTombo and WebTombo
+  * https://hg.sr.ht/~clach04/pytombo PyTombo is an old Python 2 project with WxTombo and WebTombo
 
 ### Windows
 
