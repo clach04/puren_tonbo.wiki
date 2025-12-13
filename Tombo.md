@@ -26,7 +26,7 @@ See https://github.com/clach04/puren_tonbo/wiki/Tombo#software-links for more de
 ### Windows
 
   * https://github.com/clach04/tombo
-  * TomboU
+  * TomboU - https://sourceforge.net/projects/tombo-u/
   * Windows Mobile / WinCE / PockectPC
 
 ## CHI / CHS / BF01 - Format / Specification
