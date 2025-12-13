@@ -10,6 +10,8 @@ Original http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
 ## Applications
 
+See https://github.com/clach04/puren_tonbo/wiki/Tombo#software-links for more detailed overviews and links.
+
 ### Android
 
   * https://github.com/clach04/kumagusu_mirror/
