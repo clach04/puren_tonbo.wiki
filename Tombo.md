@@ -63,6 +63,13 @@ Incremental search with control over encrypted search or not.
           * https://github.com/clach04/tombo_cvs - old code, 2002-2006. Contains branches for older versions
           * https://github.com/clach04/tombo - latest, with some minor new features ahead of upstream - missing CVS history, 2009+
 
+### Tombo-U
+
+Tombo (U)
+Tombo with multi-lingual notes support
+
+https://sourceforge.net/projects/tombo-u/
+
 ### kumagusu
 
 Offers full search results rather than incremental. Always searches encryptes notes whether you want that or not.
