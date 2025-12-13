@@ -13,6 +13,7 @@ Original http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 ### Android
 
   * https://github.com/clach04/kumagusu_mirror/
+  * mininoteviewer - very dated Android version/UI. Implements incremental search, like original Tombo
 
 ### Cross Platform
 
