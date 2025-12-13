@@ -65,6 +65,8 @@ Incremental search with control over encrypted search or not.
 
 ### Tombo-U
 
+For Windows.
+
 Tombo (U)
 Tombo with multi-lingual notes support
 
