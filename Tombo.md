@@ -25,7 +25,7 @@ Original http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
   * TomboU
   * Windows Mobile / WinCE / PockectPC
 
-## CHI / BF01 - Format / Specification
+## CHI / CHS / BF01 - Format / Specification
 
 See https://github.com/clach04/chi_io#file-format-specification
 
