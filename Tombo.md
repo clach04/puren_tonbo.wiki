@@ -8,6 +8,23 @@ My fork https://github.com/clach04/tombo
 
 Original http://tombo.sourceforge.jp/En/ redirects to http://tombo.osdn.jp/En/
 
+## Applications
+
+### Android
+
+  * https://github.com/clach04/kumagusu_mirror/
+
+### Cross Platform
+
+  * this project https://github.com/clach04/puren_tonbo/wiki/Tombo/_edit
+  * old Python 2 project WxTombo and WebTombo
+
+### Windows
+
+  * https://github.com/clach04/tombo
+  * TomboU
+  * Windows Mobile / WinCE / PockectPC
+
 ## CHI / BF01 - Format / Specification
 
 See https://github.com/clach04/chi_io#file-format-specification
