@@ -16,6 +16,7 @@ See https://github.com/clach04/puren_tonbo/wiki/Tombo#software-links for more de
 
   * https://github.com/clach04/kumagusu_mirror/
   * mininoteviewer - very dated Android version/UI. Implements incremental search, like original Tombo
+      * https://github.com/clach04/mininoteviewer_mirror
   * Tombo Edit
 
 ### Cross Platform
