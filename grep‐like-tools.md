@@ -3,6 +3,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * grep
   * ripgrep - rg - https://github.com/BurntSushi/ripgrep
   * the silver searcher - ag - https://github.com/ggreer/the_silver_searcher
+      * https://github.com/JFLarvoire/the_silver_searcher - The Silver Searcher for Windows
   * sift - https://github.com/svent/sift
   * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
