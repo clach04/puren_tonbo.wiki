@@ -7,6 +7,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
       * https://github.com/k-takata/the_silver_searcher-win32
   * sift - https://github.com/svent/sift
       * https://github.com/clach04/sift/releases/tag/windows_color
+      * https://github.com/svent/sift/pull/123
   * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
   * ugrep - https://github.com/Genivia/ugrep - ugrep 7.8 file pattern searcher -- a user-friendly, faster, more capable grep replacement. Includes a TUI, Google-like Boolean search with AND/OR/NOT, fuzzy search, hexdumps, searches (nested) archives (zip, 7z, tar, pax, cpio), compressed files (gz, Z, bz2, lzma, xz, lz4, zstd, brotli), pdfs, docs, and more
