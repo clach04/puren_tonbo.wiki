@@ -8,7 +8,7 @@ Good old grep isn't the only (open source) text (regex) search tool.
   * sift - https://github.com/svent/sift
   * ack - https://github.com/beyondgrep/ack1/ ([latest](https://github.com/beyondgrep/ack3/))
   * pss - https://github.com/eliben/pss
-  * ugrep - https://github.com/Genivia/ugrep
+  * ugrep - https://github.com/Genivia/ugrep - ugrep 7.8 file pattern searcher -- a user-friendly, faster, more capable grep replacement. Includes a TUI, Google-like Boolean search with AND/OR/NOT, fuzzy search, hexdumps, searches (nested) archives (zip, 7z, tar, pax, cpio), compressed files (gz, Z, bz2, lzma, xz, lz4, zstd, brotli), pdfs, docs, and more
   * the_platinum_searcher - pt - https://github.com/monochromegane/the_platinum_searcher
   * https://muharem.wordpress.com/2007/05/18/python-find-files-and-search-inside-them-find-grep/
 
